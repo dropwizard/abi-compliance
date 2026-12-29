@@ -1,0 +1,11 @@
+{
+  "Affected": "11.7",
+  "Added": 0,
+  "Removed": 4,
+  "TotalProblems": 1,
+  "Source_Affected": "11.7",
+  "Source_TotalProblems": "1",
+  "Source_ReportPath": "compat_report/dropwizard-servlets/5.0.2/5.0.3/61ef4/src_compat_report.html",
+  "Archive1": "dropwizard-servlets-5.0.2.jar",
+  "Archive2": "dropwizard-servlets-5.0.3.jar"
+}

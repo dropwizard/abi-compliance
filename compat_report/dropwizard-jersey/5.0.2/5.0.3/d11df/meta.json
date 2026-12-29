@@ -1,0 +1,11 @@
+{
+  "Affected": "0.6",
+  "Added": 1,
+  "Removed": 0,
+  "TotalProblems": 1,
+  "Source_Affected": "0.6",
+  "Source_TotalProblems": "1",
+  "Source_ReportPath": "compat_report/dropwizard-jersey/5.0.2/5.0.3/d11df/src_compat_report.html",
+  "Archive1": "dropwizard-jersey-5.0.2.jar",
+  "Archive2": "dropwizard-jersey-5.0.3.jar"
+}

@@ -1,0 +1,11 @@
+{
+  "Affected": "1.2",
+  "Added": 10,
+  "Removed": 1,
+  "TotalProblems": 0,
+  "Source_Affected": "1.2",
+  "Source_TotalProblems": "0",
+  "Source_ReportPath": "compat_report/dropwizard-json-logging/5.0.2/5.0.3/19906/src_compat_report.html",
+  "Archive1": "dropwizard-json-logging-5.0.2.jar",
+  "Archive2": "dropwizard-json-logging-5.0.3.jar"
+}

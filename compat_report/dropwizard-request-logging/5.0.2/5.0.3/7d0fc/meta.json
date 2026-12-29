@@ -1,0 +1,11 @@
+{
+  "Affected": "2.4",
+  "Added": 45,
+  "Removed": 1,
+  "TotalProblems": 1,
+  "Source_Affected": "2.4",
+  "Source_TotalProblems": "1",
+  "Source_ReportPath": "compat_report/dropwizard-request-logging/5.0.2/5.0.3/7d0fc/src_compat_report.html",
+  "Archive1": "dropwizard-request-logging-5.0.2.jar",
+  "Archive2": "dropwizard-request-logging-5.0.3.jar"
+}
